@@ -14,7 +14,7 @@ unsafe extern "C" fn champinon_frame(fighter: &mut L2CFighterCommon) {
     // Burla arriba: invoca un Super Champiñón.
     // Burla abajo: crece más, sin tope.
     if ControlModule::check_button_trigger(boma, *CONTROL_PAD_BUTTON_APPEAL_HI) {
-        ItemModule::have_item(boma, ItemKind(*ITEM_KIND_KINOKO), 0, 0, false, false);
+    ItemModule::have_item(boma, ItemKind(*ITEM_KIND_MUSHROOM), 0, 0, false, false);
     }
 
     if ControlModule::check_button_trigger(boma, *CONTROL_PAD_BUTTON_APPEAL_LW) {
