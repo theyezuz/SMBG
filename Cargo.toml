@@ -1,0 +1,12 @@
+[package]
+name = "champinon_infinito"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+skyline = { git = "https://github.com/ultimate-research/skyline-rs.git" }
+smash = { git = "https://github.com/ultimate-research/skyline-smash.git" }
+smashline = { git = "https://github.com/HDR-Development/smashline.git" }
