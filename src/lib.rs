@@ -10,6 +10,8 @@ const CRECIMIENTO: f32 = 1.5;
 
 unsafe extern "C" fn champinon_frame(fighter: &mut L2CFighterCommon) {
     let boma = fighter.module_accessor;
+        // PRUEBA: agrandar a todos desde el inicio.
+    PostureModule::set_scale(boma, 2.0, false);
 
     // Burla arriba: invoca un Super Champiñón.
     // Burla abajo: crece más, sin tope.
